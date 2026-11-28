@@ -12,11 +12,11 @@ tags:
   - almuerzo
   - para-llevar
   - sin-coccion
-porciones: null
-preparacion_min: null
+porciones: 1
+preparacion_min: 30
 coccion_min: null
 reposo_min: 10
-version: "1.1"
+version: "1.2"
 favorita: false
 foto: '03 - Recursos/Fotografías/Ilustraciones IA/sopa-instantanea-en-frasco-apunte-ilustracion.webp'
 foto_pendiente: true
@@ -25,7 +25,7 @@ derechos_imagen: ilustracion-ia
 revision_pendiente: true
 alertas_de_importacion: 0
 fecha_de_ingreso: "2026-11-21"
-ultima_preparacion: null
+ultima_preparacion: "2026-11-28"
 draft: false
 tipo_imagen: ilustracion-ia
 nutricion:
@@ -34,10 +34,10 @@ nutricion:
   fecha_calculo: null
   fuentes: []
   metodo: null
-  porcion_descripcion: "Por definir"
+  porcion_descripcion: "1 frasco preparado (1 porción)"
   porcion_peso_g: null
   rendimiento_total_g: null
-  porciones: null
+  porciones: 1
   incluye_acompanamientos: false
   valores_por_porcion:
     energia_kcal: null
@@ -70,11 +70,14 @@ nutricion:
 # Sopa instantánea en frasco
 
 > [!info] Antes de empezar
-> **Porciones:** por confirmar · **Preparación:** sin tiempo registrado · **Reposo:** 10 minutos  
-> **Estado:** probada (versión con el doble de base pendiente de evaluar) · **Versión:** 1.1
+> **Porciones:** 1 (todas las cantidades son por frasco) · **Preparación:** 30 minutos para 2 porciones (tiempo medido) · **Reposo:** 10 minutos  
+> **Estado:** probada · **Versión:** 1.2
 
-> [!warning] Revisión pendiente
-> La **base concentrada está duplicada** respecto de la receta de Paprika, según la preferencia indicada. **Probar y ajustar** el sabor, especialmente la sal, antes de dar esta versión por definitiva. El pollo debe estar **completamente cocido**; mantener el recipiente refrigerado hasta comer. Usar un envase **apto para agua hirviendo**.
+> [!important] ⚠️ ¡NO VOLVER A DUPLICAR LA SALSA!
+> Las cantidades indicadas **ya incluyen el doble de la versión 1.1** (que a su vez ya estaba duplicada respecto de Paprika) y son para **UNA SOLA PORCIÓN**. **No volver a duplicarlas para un frasco.** Para dos frascos, multiplicar las cantidades indicadas por dos únicamente para obtener dos porciones y repartir la mezcla en partes iguales.
+
+> [!warning] Conservación y seguridad
+> El pollo debe estar **completamente cocido**. Cocer el edamame congelado según las instrucciones del envase y enfriarlo antes de armar el frasco. Mantener refrigerado hasta comer. Usar un envase apto para agua hirviendo.
 
 ## Fotografía
 
@@ -82,7 +85,7 @@ nutricion:
 
 ## Información nutricional
 
-**Porción y rendimiento:** ND — deben definirse antes de calcular valores por porción.
+**Porción:** 1 frasco. **Peso final:** ND — pendiente de medición. La estimación nutricional está pendiente de confirmar los ingredientes y sus pesos.
 
 **Estado:** Pendiente de cálculo verificable. **ND = No disponible, no cero.** No se inventan valores por falta de datos. Incluye solo ingredientes definidos; ingredientes opcionales deben confirmarse.
 
@@ -134,10 +137,13 @@ nutricion:
 
 ## Ingredientes
 
+Todas las cantidades corresponden a **1 porción (1 frasco)**.
+
 ### Para la sopa
 
 - [ ] 40–50 g de fideos de arroz tipo vermicelli, secos
 - [ ] 75–100 g de pollo cocido, picado o desmenuzado **o** ½ taza de edamame cocido y sin vaina
+- [ ] ¼ taza de edamame congelado, sin vaina (adicional; cocer según el envase)
 - [ ] 2 cucharadas de zanahoria en juliana fina
 - [ ] 2 cucharadas de pimentón rojo en juliana fina
 - [ ] ¼ taza de pak choi (bok choy) o espinaca, lavados y picados
@@ -145,26 +151,28 @@ nutricion:
 - [ ] 1 cucharada de cilantro fresco picado (opcional)
 - [ ] Aproximadamente 1¼–1½ tazas de agua hirviendo, o lo necesario para cubrir a gusto
 
-### Para la base concentrada (cantidades duplicadas)
+### Para la base concentrada (cantidades ya duplicadas, por porción)
 
-- [ ] 3 cucharaditas de miso blanco
-- [ ] 2 cucharaditas de salsa de soya
-- [ ] 1 cucharadita de concentrado Better Than Bouillon, de pollo o verduras
-- [ ] 1 cucharadita de aceite de sésamo tostado
-- [ ] 1 cucharadita de sriracha, o a gusto
-- [ ] 1 cucharadita de jengibre fresco rallado
-- [ ] ¼ cucharadita de ajo en polvo
-- [ ] 1 cucharadita de vinagre de arroz
+> [!important] ⚠️ **NO DUPLICAR DE NUEVO.** Esta lista completa es para un solo frasco. Las cantidades ya incorporan el aumento de sabor.
+
+- [ ] 6 cucharaditas de miso blanco
+- [ ] 4 cucharaditas de salsa de soya
+- [ ] 2 cucharaditas de concentrado Better Than Bouillon, de pollo o verduras
+- [ ] 2 cucharaditas de aceite de sésamo tostado
+- [ ] 2 cucharaditas de sriracha, o a gusto
+- [ ] 2 cucharaditas de jengibre fresco rallado
+- [ ] ½ cucharadita de ajo en polvo
+- [ ] 2 cucharaditas de vinagre de arroz
 
 ## Preparación
 
 ### 1. Armar el recipiente
 
-Corta en juliana fina **2 cucharadas de zanahoria** y **2 cucharadas de pimentón rojo**. Lava y pica **¼ taza de pak choi o espinaca**. Pon en un frasco o recipiente apto para agua hirviendo **40–50 g de vermicelli de arroz secos**, **75–100 g de pollo ya cocido** (o **½ taza de edamame cocido**), las verduras, **1 cucharada de cebollín** y **1 cucharada de cilantro** (opcional).
+Cuece **¼ taza de edamame congelado sin vaina** según las instrucciones del envase y enfríalo. Corta en juliana fina **2 cucharadas de zanahoria** y **2 cucharadas de pimentón rojo**. Lava y pica **¼ taza de pak choi o espinaca**. Pon en un frasco o recipiente apto para agua hirviendo **40–50 g de vermicelli de arroz secos**, **75–100 g de pollo ya cocido** (o **½ taza de edamame cocido**), el edamame adicional ya cocido (**¼ taza**), las verduras, **1 cucharada de cebollín** y **1 cucharada de cilantro** (opcional).
 
 ### 2. Agregar la base concentrada
 
-Mezcla **3 cucharaditas de miso blanco**, **2 cucharaditas de salsa de soya**, **1 cucharadita de concentrado de caldo**, **1 cucharadita de aceite de sésamo**, **1 cucharadita de sriracha**, **1 cucharadita de jengibre rallado**, **¼ cucharadita de ajo en polvo** y **1 cucharadita de vinagre de arroz**. Agrega esta mezcla al recipiente, tápalo y **mantenlo refrigerado** hasta la hora de almuerzo.
+Mezcla **6 cucharaditas de miso blanco**, **4 cucharaditas de salsa de soya**, **2 cucharaditas de concentrado de caldo**, **2 cucharaditas de aceite de sésamo**, **2 cucharaditas de sriracha**, **2 cucharaditas de jengibre rallado**, **½ cucharadita de ajo en polvo** y **2 cucharaditas de vinagre de arroz**. **No duplicar estas cantidades: son para un solo frasco.** Agrega esta mezcla al recipiente, tápalo y **mantenlo refrigerado** hasta la hora de almuerzo.
 
 ### 3. Servir
 
@@ -175,15 +183,16 @@ Cuando vayas a comer, agrega aproximadamente **1¼–1½ tazas de agua hirviendo
 > [!warning] Completar durante la próxima preparación
 > Anotar estas mediciones para calcular valores nutricionales confiables. **No modificar cantidades originales sin comprobarlas.**
 
-- [ ] Definir cuántas porciones reales rinde esta receta y qué cantidad se considera una porción.
+- [x] Definir el rendimiento: 1 frasco = 1 porción; se prepararon 2 porciones en 30 minutos.
 - [ ] Pesar el rendimiento final comestible (g o mL) y una porción representativa; registrar pérdidas por cocción cuando corresponda.
 - [ ] Confirmar qué ingredientes opcionales se usaron y en qué cantidad; definir si se incluyen en la porción nutricional.
 - [ ] Opcional sin confirmar: 1 cucharada de cilantro fresco picado (opcional)
 - [ ] Opcional sin confirmar: Aproximadamente 1¼–1½ tazas de agua hirviendo, o lo necesario para cubrir a gusto
-- [ ] Opcional sin confirmar: 1 cucharadita de sriracha, o a gusto
+- [ ] Opcional sin confirmar: 2 cucharaditas de sriracha, o a gusto
 - [ ] Confirmar el peso real (g) de los siguientes ingredientes antes de calcular la nutrición:
 - [ ] Medir: 40–50 g de fideos de arroz tipo vermicelli, secos
 - [ ] Medir: 75–100 g de pollo cocido, picado o desmenuzado **o** ½ taza de edamame cocido y sin vaina
+- [ ] Medir: ¼ taza de edamame congelado adicional; confirmar la alternativa de proteína utilizada.
 - [ ] Medir: 2 cucharadas de zanahoria en juliana fina
 - [ ] Medir: 2 cucharadas de pimentón rojo en juliana fina
 - [ ] Medir: ¼ taza de pak choi (bok choy) o espinaca, lavados y picados
@@ -199,14 +208,15 @@ Cuando vayas a comer, agrega aproximadamente **1¼–1½ tazas de agua hirviendo
 
 ### Cambios incorporados a la receta
 
+- **Versión 1.2 (28-11-2026):** se incorporó ¼ taza de edamame congelado adicional por porción y se duplicaron las cantidades de la base respecto de la versión 1.1 para mejorar el sabor. Se registró un tiempo real de preparación de 30 minutos para dos frascos.
 - **Versión 1.1:** se añadió el procedimiento explicado en casa y se **duplicaron únicamente las cantidades de la base concentrada**. El resto de los ingredientes se mantuvo igual que en Paprika.
 
 ### Para probar la próxima vez
 
-- [ ] Confirmar que el sabor de la base duplicada queda equilibrado; ajustar agua o condimentos si hace falta.
+- [ ] Confirmar el equilibrio de sal y picante de la versión 1.2; no volver a duplicar la base por porción.
 - [ ] Confirmar qué cantidad de agua y qué recipiente dan la mejor textura a los fideos después de 10 minutos.
 - [ ] Tomar una fotografía propia.
 
 ## Historial de preparaciones
 
-> Agrega aquí un registro de la registro de cocina después de preparar esta versión.
+- **28-11-2026 — Versión 1.2:** 2 porciones preparadas en 30 minutos. Se agregó ¼ taza de edamame congelado por frasco y se duplicó la base concentrada por porción para mejorar el sabor. El tiempo registrado corresponde a la preparación de ambos frascos, no a cada uno por separado.
