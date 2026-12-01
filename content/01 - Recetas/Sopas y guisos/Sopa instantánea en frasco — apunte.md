@@ -16,7 +16,7 @@ porciones: 1
 preparacion_min: 30
 coccion_min: null
 reposo_min: 10
-version: "1.2"
+version: "1.3"
 favorita: false
 foto: '03 - Recursos/Fotografías/Propias aprobadas/sopa-instantanea-en-frasco-foto-propia.jpg'
 foto_pendiente: false
@@ -71,10 +71,8 @@ nutricion:
 
 > [!info] Antes de empezar
 > **Porciones:** 1 (todas las cantidades son por frasco) · **Preparación:** 30 minutos para 2 porciones (tiempo medido) · **Reposo:** 10 minutos  
-> **Estado:** probada · **Versión:** 1.2
+> **Estado:** probada · **Versión:** 1.3
 
-> [!important] ⚠️ ¡NO VOLVER A DUPLICAR LA SALSA!
-> Las cantidades indicadas **ya incluyen el doble de la versión 1.1** (que a su vez ya estaba duplicada respecto de Paprika) y son para **UNA SOLA PORCIÓN**. **No volver a duplicarlas para un frasco.** Para dos frascos, multiplicar las cantidades indicadas por dos únicamente para obtener dos porciones y repartir la mezcla en partes iguales.
 
 > [!warning] Conservación y seguridad
 > El pollo debe estar **completamente cocido**. Cocer el edamame congelado según las instrucciones del envase y enfriarlo antes de armar el frasco. Mantener refrigerado hasta comer. Usar un envase apto para agua hirviendo.
@@ -151,18 +149,16 @@ Todas las cantidades corresponden a **1 porción (1 frasco)**.
 - [ ] 1 cucharada de cilantro fresco picado (opcional)
 - [ ] Aproximadamente 1¼–1½ tazas de agua hirviendo, o lo necesario para cubrir a gusto
 
-### Para la base concentrada (cantidades ya duplicadas, por porción)
+### Para la base concentrada (por porción)
 
-> [!important] ⚠️ **NO DUPLICAR DE NUEVO.** Esta lista completa es para un solo frasco. Las cantidades ya incorporan el aumento de sabor.
-
-- [ ] 6 cucharaditas de miso blanco
-- [ ] 4 cucharaditas de salsa de soya
-- [ ] 2 cucharaditas de concentrado Better Than Bouillon, de pollo o verduras
-- [ ] 2 cucharaditas de aceite de sésamo tostado
-- [ ] 2 cucharaditas de sriracha, o a gusto
-- [ ] 2 cucharaditas de jengibre fresco rallado
-- [ ] ½ cucharadita de ajo en polvo
-- [ ] 2 cucharaditas de vinagre de arroz
+- [ ] 2 cucharaditas de salsa de soya
+- [ ] 1 cucharadita de concentrado Better Than Bouillon, de pollo o verduras
+- [ ] 1 cucharadita de aceite de sésamo tostado
+- [ ] 1 cucharadita de sriracha
+- [ ] 1 cucharadita de jengibre fresco rallado
+- [ ] ¼ cucharadita de ajo en polvo
+- [ ] 1 cucharadita de vinagre de arroz
+- [ ] 3 cucharaditas de pasta de miso blanco
 
 ## Preparación
 
@@ -172,7 +168,7 @@ Cuece **¼ taza de edamame congelado sin vaina** según las instrucciones del en
 
 ### 2. Agregar la base concentrada
 
-Mezcla **6 cucharaditas de miso blanco**, **4 cucharaditas de salsa de soya**, **2 cucharaditas de concentrado de caldo**, **2 cucharaditas de aceite de sésamo**, **2 cucharaditas de sriracha**, **2 cucharaditas de jengibre rallado**, **½ cucharadita de ajo en polvo** y **2 cucharaditas de vinagre de arroz**. **No duplicar estas cantidades: son para un solo frasco.** Agrega esta mezcla al recipiente, tápalo y **mantenlo refrigerado** hasta la hora de almuerzo.
+Mezcla **2 cucharaditas de salsa de soya**, **1 cucharadita de concentrado Better Than Bouillon**, **1 cucharadita de aceite de sésamo tostado**, **1 cucharadita de sriracha**, **1 cucharadita de jengibre fresco rallado**, **¼ cucharadita de ajo en polvo**, **1 cucharadita de vinagre de arroz** y **3 cucharaditas de pasta de miso blanco**. Agrega esta mezcla al recipiente, tápalo y **mantenlo refrigerado** hasta la hora de almuerzo.
 
 ### 3. Servir
 
@@ -188,7 +184,6 @@ Cuando vayas a comer, agrega aproximadamente **1¼–1½ tazas de agua hirviendo
 - [ ] Confirmar qué ingredientes opcionales se usaron y en qué cantidad; definir si se incluyen en la porción nutricional.
 - [ ] Opcional sin confirmar: 1 cucharada de cilantro fresco picado (opcional)
 - [ ] Opcional sin confirmar: Aproximadamente 1¼–1½ tazas de agua hirviendo, o lo necesario para cubrir a gusto
-- [ ] Opcional sin confirmar: 2 cucharaditas de sriracha, o a gusto
 - [ ] Confirmar el peso real (g) de los siguientes ingredientes antes de calcular la nutrición:
 - [ ] Medir: 40–50 g de fideos de arroz tipo vermicelli, secos
 - [ ] Medir: 75–100 g de pollo cocido, picado o desmenuzado **o** ½ taza de edamame cocido y sin vaina
@@ -208,15 +203,16 @@ Cuando vayas a comer, agrega aproximadamente **1¼–1½ tazas de agua hirviendo
 
 ### Cambios incorporados a la receta
 
-- **Versión 1.2 (28-11-2026):** se incorporó ¼ taza de edamame congelado adicional por porción y se duplicaron las cantidades de la base respecto de la versión 1.1 para mejorar el sabor. Se registró un tiempo real de preparación de 30 minutos para dos frascos.
-- **Versión 1.1:** se añadió el procedimiento explicado en casa y se **duplicaron únicamente las cantidades de la base concentrada**. El resto de los ingredientes se mantuvo igual que en Paprika.
+- **Versión 1.3 (01-12-2026):** se corrigieron las cantidades de los ocho ingredientes de la base concentrada para una porción.
+- **Versión 1.2 (28-11-2026):** se incorporó ¼ taza de edamame congelado adicional por porción. Se registró un tiempo real de preparación de 30 minutos para dos frascos.
+- **Versión 1.1:** se añadió el procedimiento explicado en casa. El resto de los ingredientes se mantuvo igual que en Paprika.
 
 ### Para probar la próxima vez
 
-- [ ] Confirmar el equilibrio de sal y picante de la versión 1.2; no volver a duplicar la base por porción.
+- [ ] Confirmar el equilibrio de sal y picante de la versión 1.3.
 - [ ] Confirmar qué cantidad de agua y qué recipiente dan la mejor textura a los fideos después de 10 minutos.
 - [x] Tomar una fotografía propia.
 
 ## Historial de preparaciones
 
-- **28-11-2026 — Versión 1.2:** 2 porciones preparadas en 30 minutos. Se agregó ¼ taza de edamame congelado por frasco y se duplicó la base concentrada por porción para mejorar el sabor. El tiempo registrado corresponde a la preparación de ambos frascos, no a cada uno por separado.
+- **28-11-2026 — Versión 1.2:** 2 porciones preparadas en 30 minutos. Se agregó ¼ taza de edamame congelado por frasco. El tiempo registrado corresponde a la preparación de ambos frascos, no a cada uno por separado.
