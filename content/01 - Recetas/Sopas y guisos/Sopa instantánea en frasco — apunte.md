@@ -18,16 +18,16 @@ coccion_min: null
 reposo_min: 10
 version: "1.2"
 favorita: false
-foto: '03 - Recursos/Fotografías/Ilustraciones IA/sopa-instantanea-en-frasco-apunte-ilustracion.webp'
-foto_pendiente: true
+foto: '03 - Recursos/Fotografías/Propias aprobadas/sopa-instantanea-en-frasco-foto-propia.jpg'
+foto_pendiente: false
 imagen_importada: false
-derechos_imagen: ilustracion-ia
+derechos_imagen: propia-aprobada
 revision_pendiente: true
 alertas_de_importacion: 0
 fecha_de_ingreso: "2026-11-21"
 ultima_preparacion: "2026-11-28"
 draft: false
-tipo_imagen: ilustracion-ia
+tipo_imagen: fotografia-propia
 nutricion:
   version: 2
   estado: pendiente
@@ -81,7 +81,7 @@ nutricion:
 
 ## Fotografía
 
-![[sopa-instantanea-en-frasco-apunte-ilustracion.webp]]
+![[sopa-instantanea-en-frasco-foto-propia.jpg]]
 
 ## Información nutricional
 
@@ -215,7 +215,7 @@ Cuando vayas a comer, agrega aproximadamente **1¼–1½ tazas de agua hirviendo
 
 - [ ] Confirmar el equilibrio de sal y picante de la versión 1.2; no volver a duplicar la base por porción.
 - [ ] Confirmar qué cantidad de agua y qué recipiente dan la mejor textura a los fideos después de 10 minutos.
-- [ ] Tomar una fotografía propia.
+- [x] Tomar una fotografía propia.
 
 ## Historial de preparaciones
 

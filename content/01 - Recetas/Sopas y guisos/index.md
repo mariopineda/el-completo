@@ -40,7 +40,7 @@ Preparaciones de cuchara para entrar en calor.
   [[Sopa de porotos negros con verduras]] <span class="el-completo-estados" title="Por probar; Datos pendientes de revisión" aria-label="Por probar; Datos pendientes de revisión">🧪 ⚠️</span>
 - ![[sopa-de-porotos-negros-en-olla-lenta-ilustracion.webp]]  
   [[Sopa de porotos negros en olla lenta]] <span class="el-completo-estados" title="Por probar; Datos pendientes de revisión" aria-label="Por probar; Datos pendientes de revisión">🧪 ⚠️</span>
-- ![[sopa-instantanea-en-frasco-apunte-ilustracion.webp]]  
+- ![[sopa-instantanea-en-frasco-foto-propia.jpg]]  
   [[Sopa instantánea en frasco — apunte]] <span class="el-completo-estados" title="Datos pendientes de revisión" aria-label="Datos pendientes de revisión">⚠️</span>
 - ![[sopa-tailandesa-de-fideos-con-curry-rojo-ilustracion.webp]]  
   [[Sopa tailandesa de fideos con curry rojo]] <span class="el-completo-estados" title="Por probar; Datos pendientes de revisión" aria-label="Por probar; Datos pendientes de revisión">🧪 ⚠️</span>
