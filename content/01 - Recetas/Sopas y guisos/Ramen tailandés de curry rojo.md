@@ -10,14 +10,14 @@ tags:
 porciones: 2
 preparacion_min: null
 coccion_min: null
-version: '1.0'
+version: '1.1'
 favorita: false
 foto: '03 - Recursos/Fotografías/Ilustraciones IA/ramen-tailandes-de-curry-rojo-ilustracion.webp'
 foto_pendiente: true
 imagen_importada: false
 derechos_imagen: ilustracion-ia
 revision_pendiente: true
-alertas_de_importacion: 1
+alertas_de_importacion: 0
 fecha_de_ingreso: '2026-11-21'
 ultima_preparacion: null
 draft: false
@@ -65,16 +65,15 @@ nutricion:
 
 > [!info] Antes de empezar
 > **Porciones:** 2 · **Preparación:** por verificar · **Cocción:** por verificar
-> **Estado:** por probar · **Versión:** 1.0 · **Revisión:** pendiente
+> **Estado:** por probar · **Versión:** 1.1 · **Revisión:** pendiente
 
 ## Revisión pendiente
 
 > [!danger] Pendiente de revisar antes de cocinar o considerarla revisada
 > Esta receta se importó sin corregir silenciosamente cantidades contradictorias o datos faltantes. **Revisa los avisos y el procedimiento antes de usarla.**
 
-**Observaciones detectadas en la importación:**
+**Observaciones de importación:** sin alertas de cantidades pendientes.
 
-- ⚠️ El método incluye azúcar de caña pero los ingredientes originales no la enumeran. No inventar la cantidad; decidir antes de cocinar.
 
 **Lista de comprobación:**
 
@@ -158,7 +157,6 @@ nutricion:
 - [ ] 3 tazas de fideos ramen cocidos
 - [ ] 1 taza (200 g) de tofu firme en cubitos
 - [ ] 1 cucharadita de sal (o a gusto)
-- [ ] Azúcar de caña — cantidad no registrada, aparece solo en el método
 
 ## Preparación
 
@@ -172,7 +170,7 @@ En una olla, calienta **2 cucharadas de aceite vegetal** y saltea **2 chalotas**
 
 ### 3. Preparar caldo
 
-Añade **2 cucharadas de pasta de curry rojo**, **1 lata de leche de coco de 398 mL** y **1 taza de caldo de verduras**. El original también dice agregar azúcar de caña, pero **no hay cantidad registrada**. Hierve y cocina suave unos **10 minutos**.
+Añade **2 cucharadas de pasta de curry rojo**, **1 lata de leche de coco de 398 mL** y **1 taza de caldo de verduras**. Hierve y cocina suave unos **10 minutos**.
 
 ### 4. Terminar
 
@@ -204,7 +202,7 @@ Incorpora **3 tazas de fideos ramen ya cocidos**, **1 taza de tofu** y los **3 p
 
 ### Cambios incorporados a la receta
 
-- Ninguno todavía.
+- 2026-12-05 (v1.1): Se eliminó el azúcar de caña de los ingredientes y de la preparación. Se mantienen las demás cantidades y pasos.
 
 ### Para probar la próxima vez
 
