@@ -17,7 +17,7 @@ porciones: 4
 preparacion_min: 15
 coccion_min: 40
 tiempo_total: "55 minutos aprox."
-version: "1.0"
+version: "1.1"
 favorita: false
 foto: "03 - Recursos/Fotografías/Ilustraciones IA/chili-de-bisonte-o-vacuno-con-abundantes-verduras-ilustracion.webp"
 foto_pendiente: true
@@ -27,7 +27,7 @@ tipo_imagen: ilustracion-ia
 revision_pendiente: false
 alertas_de_importacion: 0
 fecha_de_ingreso: "2026-11-22"
-ultima_preparacion: null
+ultima_preparacion: "2026-12-05"
 draft: false
 noindex: true
 nutricion:
@@ -72,7 +72,7 @@ nutricion:
 # Chili de bisonte o vacuno con abundantes verduras
 
 > [!info] 🧪 POR PROBAR
-> **Versión 1.0, pendiente de la primera preparación documentada.** Receta original desarrollada en casa; no procede de Paprika. Ajustar sazón, humedad, textura del zapallito y tamaño de la porción antes de darla por definitiva.
+> **Versión 1.1, primera preparación documentada el 5 de diciembre de 2026.** Receta original desarrollada en casa; no procede de Paprika. Se redujo la cantidad de marinara tras preparar un lote doble con bisonte. Queda pendiente confirmar el rendimiento, la sazón y la textura finales.
 
 Un chili con **más verduras que carne**, porotos rojos y sabor profundo de tomate. Puedes usar **bisonte molido o carne molida magra de vacuno**. Los champiñones aportan sabor umami; el zapallito italiano suma variedad y volumen sin necesitar más carne. **Sin lentejas.**
 
@@ -102,7 +102,7 @@ Un chili con **más verduras que carne**, porotos rojos y sabor profundo de toma
 
 ### Tomate y líquido
 
-- [ ] **500–600 mL** de salsa marinara, idealmente sin azúcar añadido (anotar marca y cantidad usada)
+- [ ] **324 mL** de salsa marinara (½ frasco de 648 mL de Stefano Faita Marinara; marca utilizada en la primera preparación)
 - [ ] **1 cucharada (15 mL)** de concentrado de tomate (*tomato paste*)
 - [ ] **½ taza (125 mL)** de caldo bajo en sodio, de vacuno o verduras, o agua; disponer de hasta **½ taza adicional** solo si es necesaria
 
@@ -123,9 +123,13 @@ Un chili con **más verduras que carne**, porotos rojos y sabor profundo de toma
 1. **Dorar la carne (5–7 min).** Calienta una olla grande de fondo grueso a fuego medio-alto. Agrega los **250 g de bisonte o vacuno molido**, desmenuza y cocina hasta dorar y cocer por completo. Retira y reserva. Si queda exceso de grasa de una carne más grasa, retíralo.
 2. **Concentrar el sabor de las verduras (8–10 min).** Añade la **cucharada de aceite** a la olla y sofríe **cebolla, pimentón, zanahoria y 200 g de champiñones**. Revuelve ocasionalmente hasta que las verduras se ablanden y se evapore parte del líquido de los champiñones. **Todavía no agregues el zapallito italiano.**
 3. **Tostar brevemente el concentrado y las especias (60–90 s).** Agrega **3 dientes de ajo**, **1 cucharada de mezcla para chili**, **1 cucharadita de comino**, **1 cucharadita de paprika ahumada**, **½ cucharadita de orégano** y **1 cucharada de concentrado de tomate**. Revuelve sin parar hasta que el concentrado se oscurezca ligeramente y los aromas se intensifiquen. Evita que se quemen.
-4. **Formar el chili.** Devuelve la carne cocida a la olla. Incorpora **1 lata de porotos rojos escurridos**, **500–600 mL de marinara**, **½ taza (125 mL) de caldo o agua** y **1 zapallito italiano en cubos de 1 cm**. Mezcla y lleva a hervor suave.
+4. **Formar el chili.** Devuelve la carne cocida a la olla. Incorpora **1 lata de porotos rojos escurridos**, **324 mL de marinara**, **½ taza (125 mL) de caldo o agua** y **1 zapallito italiano en cubos de 1 cm**. Mezcla y lleva a hervor suave.
 5. **Cocinar lentamente (20–25 min).** Baja el fuego y cocina **destapado**, removiendo cada pocos minutos. El zapallito debe quedar cocido pero reconocible, y la salsa espesa. Como el zapallito libera agua, **no agregues más líquido a menos que el chili esté demasiado espeso**; entonces añade pequeñas cantidades del **½ taza adicional** disponible.
 6. **Ajustar y servir.** Prueba y corrige **sal y pimienta**. Si se desea, incorpora **1–2 cucharaditas de lima o vinagre**. Reparte en **4 porciones** y sirve con los acompañamientos opcionales por separado.
+
+## Variante para 8 porciones (lote doble)
+
+Duplica todos los ingredientes de la receta base: **500 g de bisonte molido**, 2 latas de porotos rojos, 400 g de champiñones, 2 cebollas, 2 pimentones, 2 zanahorias, 2 zapallitos italianos (400 g), 6 dientes de ajo, **1 frasco de Stefano Faita Marinara (648 mL)**, 2 cucharadas de concentrado de tomate, hasta 250 mL de caldo inicial según consistencia, 2 cucharadas de aceite de oliva, 2 cucharadas de mezcla para chili, 2 cucharaditas de comino, 2 cucharaditas de paprika ahumada, 1 cucharadita de orégano, sal y pimienta a gusto. Opcional: 2–4 cucharaditas de lima o vinagre. Sigue la misma preparación, duplicando las cantidades de cada paso; agrega el caldo gradualmente si hace falta. Rendimiento objetivo: 8 porciones.
 
 ## Notas de cocina
 
@@ -138,7 +142,7 @@ Un chili con **más verduras que carne**, porotos rojos y sabor profundo de toma
 
 ## Información nutricional
 
-**Porción:** 1 de 4 porciones estimadas (peso final por medir). **Acompañamientos:** excluidos. **Variante de referencia:** por decidir al cocinar (bisonte o vacuno).
+**Porción:** 1 de 4 porciones estimadas (peso final por medir). **Acompañamientos:** excluidos. **Variante de referencia:** bisonte en la preparación documentada; valores nutricionales aún pendientes.
 
 **Estado:** **Pendiente de cálculo verificable.** **ND** = *no disponible*, **no cero**. No se asignan cifras inventadas porque el tipo de carne, el peso escurrido de los porotos, la marca de marinara, el volumen usado y el peso final de la preparación afectan los resultados.
 
@@ -190,10 +194,10 @@ Un chili con **más verduras que carne**, porotos rojos y sabor profundo de toma
 - [ ] Confirmar **bisonte o vacuno**, peso real y porcentaje de grasa según etiqueta.
 - [ ] Pesar **los porotos escurridos** (g), no solo el volumen de la lata.
 - [ ] Pesar **cebolla, pimentón, zanahoria, zapallito, ajo y champiñones** después de prepararlos; confirmar los 200 g de champiñones y zapallito.
-- [ ] Anotar **marca, etiqueta y cantidad exacta de marinara** (500–600 mL) y del caldo; registrar el concentrado y el aceite realmente usados.
+- [ ] Anotar **etiqueta y cantidad exacta de marinara** (324 mL por 4 porciones; 648 mL por 8) y del caldo; registrar el concentrado y el aceite realmente usados.
 - [ ] Medir **cantidad final cocida** (g), **número de porciones reales** y **gramos de una porción**.
 - [ ] Registrar sal, lima/vinagre y acompañamientos efectivamente usados; excluir los opcionales de la base si no se cuantificaron.
-- [ ] Evaluar el equilibrio de sazón, humedad del chili y firmeza del zapallito; ajustar tiempos para la versión 1.1.
+- [ ] Evaluar el equilibrio de sazón, humedad del chili y firmeza del zapallito; ajustar tiempos si fuera necesario.
 - [ ] Calcular nutrientes con **Canadian Nutrient File / USDA FoodData Central** y etiquetas concretas antes de reemplazar `null` y `ND`.
 
 ## Conservación
@@ -204,10 +208,11 @@ Enfría rápidamente en recipientes poco profundos y refrigera a **4 °C o menos
 
 ### Lo que funcionó
 
-- Pendiente de la primera preparación documentada.
+- Se preparó un lote doble de bisonte con un solo frasco de marinara de 648 mL; la cantidad anterior parecía excesiva. Evaluación final de sabor, textura y rendimiento pendiente.
 
 ### Cambios incorporados a la receta
 
+- **Versión 1.1:** 324 mL de marinara para 4 porciones; 648 mL para 8 porciones. Marca utilizada: Stefano Faita Marinara.
 - **Versión 1.0:** sin lentejas; 250 g de bisonte o vacuno, 200 g de champiñones, 200 g de zapallito italiano y 1 cucharada de concentrado de tomate.
 
 ### Para probar la próxima vez
@@ -215,6 +220,8 @@ Enfría rápidamente en recipientes poco profundos y refrigera a **4 °C o menos
 - [ ] Registrar la textura y el dulzor de la salsa marinara utilizada.
 
 ## Historial de preparaciones
+
+- **2026-12-05 — Primera preparación documentada (lote doble):** 500 g de bisonte molido; se utilizó 1 frasco de salsa marinara Stefano Faita de 648 mL en vez de los 1–1,2 L previstos. Se mantiene el resto de los ingredientes del lote doble. Rendimiento objetivo: 8 porciones; rendimiento real y peso final pendientes de registrar.
 
 - **2026-11-22 — Creación:** receta elaborada en conversación; aún sin preparación documentada.
 
