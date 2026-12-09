@@ -11,6 +11,7 @@ Recetas que todavía estamos probando y mejorando.
 - [[Avena remojada de la noche anterior]]
 - [[Avena remojada estilo Buff Dudes — apunte]]
 - [[Avena remojada vegana — apunte]]
+- [[Batido proteico de arándanos, avena y mantequilla de maní]]
 - [[Batido proteico para resistencia]]
 - [[Borsch vegano de betarraga]]
 - [[Caldo de huesos para perros en olla lenta]]
