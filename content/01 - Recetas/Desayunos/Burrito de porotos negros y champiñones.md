@@ -1,5 +1,7 @@
 ---
-title: "Burrito de porotos negros y champiñones"
+title: "Burrito relleno de porotos negros y champiñones"
+aliases:
+  - "Burrito de porotos negros y champiñones"
 description: "Burrito vegetariano de desayuno con porotos negros, champiñones dorados y verduras."
 tags:
   - desayuno
@@ -54,7 +56,7 @@ nutricion:
   clasificaciones_verificadas: []
 noindex: true
 ---
-# Burrito de porotos negros y champiñones
+# Burrito relleno de porotos negros y champiñones
 
 > [!info] 🧪 POR PROBAR
 > **Receta aún no probada en nuestra cocina.** Evaluar sabor, sazón, humedad del relleno y tamaño de la porción antes de darla por definitiva.
@@ -101,6 +103,12 @@ noindex: true
 5. **Terminar el relleno.** Agregar la espinaca hasta que se ablande. Incorporar la salsa y el jugo de lima. Cocinar brevemente, hasta lograr un relleno jugoso pero no aguado. Ajustar sal y pimienta.
 6. **Armar los burritos.** Entibiar las tortillas para que sean flexibles. Repartir el relleno en cuatro, doblar los costados y enrollar firmemente.
 7. **Tostar.** Colocar cada burrito con el cierre hacia abajo en un sartén seco. Dorar 1–2 minutos por lado hasta que quede ligeramente crujiente.
+
+## Historial de preparaciones
+
+### 12-12-2026 — Tanda de 8 burritos
+
+Se acordó duplicar la receta base para el cook-up: 8 tortillas, 4 tazas de porotos negros, 600 g de champiñones, 2 cebollas, 2 pimentones rojos, 4 tazas de espinaca, 4 dientes de ajo, 2 cucharadas de aceite de oliva, 2 cucharaditas de comino, 2 de paprika ahumada, 1 de ají en polvo, 1–1½ tazas de salsa espesa, jugo de 1 lima, sal y pimienta. Dorar los champiñones en tandas si es necesario. La receta base sigue rindiendo 4 burritos; el resultado de esta tanda aún no está confirmado.
 
 ## Notas de cocina
 

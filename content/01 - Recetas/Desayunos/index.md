@@ -11,7 +11,7 @@ Para comenzar el día con ganas.
 
 ## Recetas ilustradas (5)
 - ![[Burrito de porotos negros y champiñones.webp]]  
-  [[Burrito de porotos negros y champiñones]] <span class="el-completo-estados" title="Por probar" aria-label="Por probar">🧪</span>
+  [[Burrito de porotos negros y champiñones|Burrito relleno de porotos negros y champiñones]] <span class="el-completo-estados" title="Por probar" aria-label="Por probar">🧪</span>
 
 - ![[avena-remojada-de-la-noche-anterior-ilustracion.webp]]  
   [[Avena remojada de la noche anterior]] <span class="el-completo-estados" title="Por probar; Datos pendientes de revisión" aria-label="Por probar; Datos pendientes de revisión">🧪 ⚠️</span>
