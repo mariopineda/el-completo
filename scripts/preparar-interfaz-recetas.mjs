@@ -46,15 +46,41 @@ console.log('El Completo — recipe counts:',JSON.stringify({total,favorites,toT
  * Publish collection links as recipe-card galleries, reusing category thumbnails.
  * The repository's Por probar.md / Favoritas.md remain simple Obsidian link lists.
  */
-const collectionCards = new Map();
-for (const category of cats) {
-  const categoryIndex = path.join(root, category, 'index.md');
-  if (!fs.existsSync(categoryIndex)) continue;
-  const source = read(categoryIndex);
-  const cardPattern = /^-\s+!\[\[([^\]\r\n]+)\]\][ \t]*\r?\n[ \t]*\[\[([^\]|\r\n]+)(?:\|[^\]\r\n]+)?\]\]([^\r\n]*)/gm;
+function collectCategoryCards(source, cards) {
+  const cardPattern = /^-[ \t]+!\[\[([^\]\r\n]+)\]\][ \t]*\r?\n[ \t]*\[\[([^\]|\r\n]+)(?:\|[^\]\r\n]+)?\]\]([^\r\n]*)/gm;
   for (const m of source.matchAll(cardPattern)) {
-    collectionCards.set(m[2].trim(), { image: m[1], badges: m[3].trim() });
+    cards.set(m[2].trim(), { image: m[1], badges: m[3].trim() });
   }
+  const textPattern = /^-[ \t]+\[\[([^\]|\r\n]+)(?:\|[^\]\r\n]+)?\]\]([^\r\n]*)/gm;
+  for (const m of source.matchAll(textPattern)) {
+    const name = m[1].trim();
+    if (!cards.has(name)) cards.set(name, { image: null, badges: m[2].trim() });
+  }
+}
+function renderCollectionCards(names, cards, published, fallbackImage) {
+  const missing = names.filter(name => !published.has(name));
+  if (missing.length) throw new Error('Collection references missing or draft recipes: ' + missing.join('; '));
+  return names.map(name => {
+    const card = cards.get(name) || { image: null, badges: '' };
+    const image = card.image || fallbackImage;
+    const badges = card.badges ? ' ' + card.badges : '';
+    const label = card.image ? '' : ' <span class="el-completo-foto-pendiente">Fotograf\u00eda pendiente</span>';
+    return '- ![[' + image + ']]  \n  [[' + name + ']]' + badges + label;
+  });
+}
+const collectionCards = new Map();
+const publishedRecipes = new Set();
+// Same verified identity image as the recent-recipes gallery.
+const fallbackImage = 'El Completo - Icono.png';
+for (const category of cats) {
+  const categoryDir = path.join(root, category);
+  for (const filename of fs.readdirSync(categoryDir).filter(f => f.endsWith('.md') && f.toLowerCase() !== 'index.md')) {
+    if (!/^[ \t]*draft:[ \t]*true[ \t]*$/m.test(read(path.join(categoryDir, filename)))) {
+      publishedRecipes.add(path.basename(filename, '.md'));
+    }
+  }
+  const categoryIndex = path.join(categoryDir, 'index.md');
+  if (fs.existsSync(categoryIndex)) collectCategoryCards(read(categoryIndex), collectionCards);
 }
 for (const collection of ['Por probar.md', 'Favoritas.md']) {
   const target = path.join(base, collection);
@@ -63,12 +89,11 @@ for (const collection of ['Por probar.md', 'Favoritas.md']) {
   const linkPattern = /^-\s+\[\[([^\]|\r\n]+)(?:\|[^\]\r\n]+)?\]\][ \t]*$/gm;
   const names = [...md.matchAll(linkPattern)].map(m => m[1].trim());
   if (names.length === 0) continue;
-  const missing = names.filter(name => !collectionCards.has(name));
-  if (missing.length) throw new Error(`${collection}: no thumbnail in category gallery for ${missing.join('; ')}`);
-  const output = names.map(name => {
-    const {image, badges} = collectionCards.get(name);
-    return `- ![[${image}]]  \n  [[${name}]]${badges ? ' ' + badges : ''}`;
-  });
+  if (names.some(name => !collectionCards.get(name)?.image) &&
+      !fs.existsSync(path.join(base, '03 - Recursos', 'Identidad visual', fallbackImage))) {
+    throw new Error('Falta el icono publico de respaldo.');
+  }
+  const output = renderCollectionCards(names, collectionCards, publishedRecipes, fallbackImage);
   md = md.replace(linkPattern, '').trimEnd();
   md += `\n\n## Recetas ilustradas (${names.length})\n\n${output.join('\n\n')}\n`;
   write(target, md);
